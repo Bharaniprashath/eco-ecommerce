@@ -1,0 +1,110 @@
+.checkout-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+}
+
+.checkout-panel {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.checkout-panel h2 {
+  color: #2D5A27;
+  margin-bottom: 2rem;
+}
+
+.checkout-section {
+  margin-bottom: 2rem;
+}
+
+.checkout-section h3 {
+  font-size: 1.1rem;
+  color: #333;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid #f1f5f9;
+  padding-bottom: 0.5rem;
+}
+
+.checkout-section input {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.inline-group {
+  display: flex;
+  gap: 1rem;
+}
+
+.payment-placeholder {
+  background-color: #f8fafc;
+  padding: 2rem;
+  text-align: center;
+  border: 1px dashed #cbd5e1;
+  border-radius: 8px;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.place-order-btn {
+  width: 100%;
+  background-color: #2D5A27;
+  color: white;
+  border: none;
+  padding: 1.25rem;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: all 0.2s;
+}
+
+.place-order-btn:hover {
+  background-color: #D2B48C;
+  color: #2D5A27;
+}
+
+.checkout-success {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+}
+
+.success-card {
+  text-align: center;
+  background: white;
+  padding: 4rem;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+.success-icon {
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+}
+
+.impact-saved {
+  background-color: #e6fced;
+  color: #166534;
+  padding: 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  margin: 2rem 0;
+}
+
+.success-card button {
+  background-color: #2D5A27;
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+}

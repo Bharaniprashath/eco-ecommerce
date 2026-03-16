@@ -1,0 +1,40 @@
+.eco-badge-container {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.platinum {
+  background: linear-gradient(135deg, #e2e2e2 0%, #ffffff 50%, #e2e2e2 100%);
+  color: #333;
+  border: 1px solid #ccc;
+}
+
+.gold {
+  background: linear-gradient(135deg, #f3e7e9 0%, #e3eeff 99%, #e3eeff 100%);
+  color: #b8860b;
+  border: 1px solid #ffd700;
+}
+
+.silver {
+  background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+  color: #708090;
+  border: 1px solid #c0c0c0;
+}
+
+.standard {
+  background-color: #f1f5f9;
+  color: #475569;
+  border: 1px solid #cbd5e1;
+}
+
+.badge-text {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
